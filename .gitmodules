@@ -1,6 +1,0 @@
-[submodule "tiny_python_projects"]
-	path = tiny_python_projects
-	url = git@github.com:harprat/tiny_python_projects.git
-[submodule "pydata-book"]
-	path = pydata-book
-	url = git@github.com:harprat/pydata-book.git
